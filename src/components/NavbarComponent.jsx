@@ -52,11 +52,12 @@ const NavbarComponent = () => {
           value={search}
         />
         <IoSearch className='search-icon' onClick={handleSearch} />
+        </div>
         <button className="dark-mode-toggle" onClick={toggleDarkMode}>
           {darkMode ? "Light Mode" : "Dark Mode"}
         </button>
       </div>
-    </div>
+    
   );
 };
 

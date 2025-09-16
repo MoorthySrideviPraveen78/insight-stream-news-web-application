@@ -61,6 +61,7 @@
    justify-content: flex-end;
    align-items: center;
    margin-bottom: 10px;
+   
 
 }
 
@@ -89,4 +90,9 @@
     width: 200px;
     transition: width 1s ease-in-out;
     border-bottom: 1.5px solid #000;
+}
+.dark-mode-toggle {
+    padding: 10px 10px;     /* smaller padding */
+    font-size: 0.5rem;     /* smaller text */
+    height: 3px;          /* optional fixed height */
 }
